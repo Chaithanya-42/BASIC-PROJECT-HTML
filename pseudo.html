@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo</title>
+    <style>
+        li::first-letter{
+            background-color: yellow;
+            color: salmon;
+        }
+        h1::first-line{
+            background-color: powderblue;
+        }
+        li::marker{
+            content:"❤️";
+        }
+        li::selection{
+            color: rgb(9, 186, 218);
+            background-color: rgb(25, 106, 117);
+        }
+          h1::after{
+            content:"Love";
+        }
+        h1::before{
+            content:"Parvathi"
+        }
+    </style>
+</head>
+<body>
+    <h1>Shiva</h1>
+      <ul>
+        <li>Riya</li>
+        <li>Liya</li>
+        <li>Piya</li>
+        <li>Kiya</li>
+        <li>Miya</li>
+      </ul>
+</body>
+</html>
